@@ -5,13 +5,15 @@
 We extend Su's theorem (2026, Theorem 3.2, p. 4) on Hanna's OEIS A174491, Formula conjecture (revision 11), by replacing monomial exponents with nonlinear polynomials having nonnegative integer coefficients and zero constant term. For Hanna's quadratic-weight formal exponential, the coefficient of x^n has reduced denominator 2^(n^2+v_2(n)) for every n>=1. A unique term of least prime-adic valuation in the coefficient recurrence determines the exact valuation; a local Euler product excludes other primes. For the polynomial weights and every integer base, the reduced numerators are positive and coprime to the base; in particular all the numerators in the paired entry A174490 are odd.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25402062](https://doi.org/10.5281/zenodo.25402062)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25402061](https://doi.org/10.5281/zenodo.25402061)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [hanna-a174491](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a174491?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Polynomial weights in Hanna's denominator conjecture: an extension of Su's theorem. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a174491?version=3
+Haobo Ma, Wenlin Zhang (2026). Polynomial weights in Hanna's denominator conjecture: an extension of Su's theorem. Mathesis, version 3. https://doi.org/10.5281/zenodo.25402062
 
 ## Statement progress
 
