@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "arithmetic": "exact integers and rational numbers",
+  "scope": "Finite coefficient comparisons; the note contains proofs for all stated indices.",
+  "cases": [
+    {
+      "base": 2,
+      "power": 2,
+      "indices": [
+        0,
+        64
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_coefficients": true,
+      "coefficient_sha256": "bdf88171f21dff6f73a28abdaf129d515e0fa7b63d3c1fa97deed2366dcd79de"
+    },
+    {
+      "base": 2,
+      "power": 3,
+      "indices": [
+        0,
+        20
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_coefficients": true,
+      "coefficient_sha256": "f11f046bc314474174165ec769dcba019252d75d50dcc890e2d6cf19fddf4307"
+    },
+    {
+      "base": 3,
+      "power": 2,
+      "indices": [
+        0,
+        32
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_coefficients": true,
+      "coefficient_sha256": "45e1cb9140984b021a31f2328b4f3f57776a23971167e32e7a654092a624e8ad"
+    },
+    {
+      "base": 6,
+      "power": 2,
+      "indices": [
+        0,
+        24
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_coefficients": true,
+      "coefficient_sha256": "f6b64ab5d990d32580ee3c7dab1460e66254850e3bb571b9f52d9c31cbd36a61"
+    },
+    {
+      "base": 10,
+      "power": 3,
+      "indices": [
+        0,
+        12
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_coefficients": true,
+      "coefficient_sha256": "2572e28a67c49261363b617c7c1cf37f08aed67d66ba0fd397dbf9026568b2da"
+    }
+  ],
+  "oeis_tables": [
+    {
+      "sequence": "A174491",
+      "source_url": "https://oeis.org/A174491/b174491.txt",
+      "source_sha256": "c08cd81c180c261704a776b27626c9beffe30b6e02108f82fea2d0e9bc3e475c",
+      "indices": [
+        0,
+        57
+      ],
+      "terms_equal": 58
+    },
+    {
+      "sequence": "A174490",
+      "source_url": "https://oeis.org/A174490/b174490.txt",
+      "source_sha256": "dacb1bea3be5cc2d9d8968e14243eb69174501030ec59e87a0a06be2d842dcd6",
+      "indices": [
+        0,
+        59
+      ],
+      "terms_equal": 60
+    }
+  ],
+  "polynomial_cases": [
+    {
+      "base": 2,
+      "polynomial_coefficients_ascending": [
+        0,
+        1,
+        1
+      ],
+      "indices": [
+        0,
+        24
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_numerators_coprime_to_base": true,
+      "coefficient_sha256": "c3de483bc9461ec6468e02f0c94a9247d23185adc1f15bf675b9904d0c43e8cc"
+    },
+    {
+      "base": 6,
+      "polynomial_coefficients_ascending": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "indices": [
+        0,
+        12
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_numerators_coprime_to_base": true,
+      "coefficient_sha256": "dd26ce17bfdd9cda7fe02166cb77a0955c60967cf6bcf51c2df0b0cd0a3252ff"
+    },
+    {
+      "base": 3,
+      "polynomial_coefficients_ascending": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "indices": [
+        0,
+        16
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_numerators_coprime_to_base": true,
+      "coefficient_sha256": "f3527b8ab4e2bc4da808d8f17c4887685cffe37754405782ca24a4e7d9b2dc59"
+    },
+    {
+      "base": 4,
+      "polynomial_coefficients_ascending": [
+        0,
+        0,
+        3
+      ],
+      "indices": [
+        0,
+        20
+      ],
+      "rational_and_integer_recurrences_equal": true,
+      "exact_reduced_denominators_equal": true,
+      "positive_numerators_coprime_to_base": true,
+      "coefficient_sha256": "9ac01690225d8038405b701cd5465e44919453b8b466d9ae92f4995b22818af5"
+    }
+  ],
+  "linear_cases": {
+    "base_and_slope": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "indices": [
+      0,
+      16
+    ],
+    "geometric_coefficients_equal": true
+  },
+  "dyadic_identities": {
+    "indices": [
+      1,
+      256
+    ],
+    "yanev_divisor_sum_identity_equal": true,
+    "dyadic_products_equal": true,
+    "reciprocal_sum_formula_equal": true,
+    "harmonic_mean_at_last_index": "65536/43691",
+    "limit_statements": "The geometric and harmonic limits have written proofs in Corollary 6."
+  },
+  "initial_coefficients": [
+    "1",
+    "1/2",
+    "5/32",
+    "19/512",
+    "1921/262144",
+    "42253/33554432"
+  ],
+  "all_checks_passed": true
+}

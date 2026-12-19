@@ -1,0 +1,15 @@
+{
+  "id": "hanna-a174491",
+  "revision": 3,
+  "problem_ids": ["hanna-a174491"],
+  "topic": "Exact denominators of formal exponentials with nonlinear polynomial weights, including Hanna's OEIS A174491 and A174490 conjecture",
+  "title": "Polynomial weights in Hanna's denominator conjecture: an extension of Su's theorem",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We extend Su's theorem (2026, Theorem 3.2, p. 4) on Hanna's OEIS A174491, Formula conjecture (revision 11), by replacing monomial exponents with nonlinear polynomials having nonnegative integer coefficients and zero constant term. For Hanna's quadratic-weight formal exponential, the coefficient of x^n has reduced denominator 2^(n^2+v_2(n)) for every n>=1. A unique term of least prime-adic valuation in the coefficient recurrence determines the exact valuation; a local Euler product excludes other primes. For the polynomial weights and every integer base, the reduced numerators are positive and coprime to the base; in particular all the numerators in the paired entry A174490 are odd.",
+  "summary": "For q>=2 and every nonlinear polynomial P with nonnegative integer coefficients and P(0)=0, den([x^n] exp(sum_{m>=1} x^m/(m*q^P(m))))=q^P(n)*product_{p|q}p^v_p(n) for n>=1. Reduced numerators are positive and coprime to q, and the constant coefficient is 1. This extends the monomial formula in Su (2026), Theorem 3.2, and reproves Hanna's conjecture in OEIS A174491, Formula (revision 11), repeated in A174490, Formula (revision 10).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S1/Recurrence/Algebraic/HannaQuadraticExponentialDyadicDenominator.lean"
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "references": [
+    {"url":"https://oeis.org/A174491","locator":"Formula and Comment fields, revision 11; Author field"},
+    {"url":"https://oeis.org/A174490","locator":"Formula and Name fields, revision 10"},
+    {"url":"https://oeis.org/A006519","locator":"Name and Formula fields, revision 304; Yanev June 30, 2017; Fried December 1, 2025; Bhatt October 8, 2026"},
+    {"url":"https://oeis.org/A006519/a006519.pdf","author":"Sela Fried","year":2025,"locator":"Theorem 2, pp. 2-3"},
+    {"url":"https://doi.org/10.5281/zenodo.23940708","author":"Lien-Hung Su","date":"2026-11-04","version":"v1","locator":"Lemma 2.1, pp. 2-3; Theorem 3.2, p. 4; Eq. (15), p. 5"}
+  ],
+  "coverage": [
+    {
+      "source":"A174491, Formula, revision 11",
+      "quote":"a(n) = 2^(n^2)*A006519(n) where A006519(n) = highest power of 2 dividing n [conjecture].",
+      "status":"Reproved; prior proof Su (2026), Theorem 3.2",
+      "scope":"Exact reduced denominator at every n>=1; constant term handled separately",
+      "location":"Corollary 3"
+    },
+    {
+      "source":"A174490, Formula, revision 10",
+      "quote":"Denominators are A174491(n) = 2^(n^2)*A006519(n) where A006519(n) = highest power of 2 dividing n [conjecture].",
+      "status":"Reproved; prior proof Su (2026), Theorem 3.2",
+      "scope":"The same denominator assertion, not a distinct numerator conjecture",
+      "location":"Corollary 3"
+    },
+    {
+      "source":"A174491, Comment, revision 11",
+      "quote":"It is surprising that these terms should consist only of powers of 2.",
+      "status":"Proved; also follows from Su (2026), Theorem 3.2",
+      "scope":"All denominators, including the constant denominator 1",
+      "location":"Corollary 3"
+    },
+    {
+      "source":"A174490, Name, revision 10",
+      "status":"Not posed; proved consequence, with prior formula Su (2026), Eq. (15)",
+      "scope":"Positive odd reduced numerators at every n>=0",
+      "location":"Corollary 3"
+    },
+    {
+      "source":"A006519, Formula, Yanev June 30, 2017, revision 304",
+      "quote":"Conjecture: a(n) = (1/(A000203(2*n)/A000203(n)-2)+1)/2.",
+      "status":"Reproved; prior proof Fried (2025), Theorem 2",
+      "scope":"All positive n; the denominator in the displayed divisor-sum expression is nonzero",
+      "location":"Corollary 6"
+    },
+    {
+      "source":"A006519, Formula, Bhatt October 8, 2026, revision 304",
+      "quote":"Product_{k=1..n} a(k) = A060818(n) = 2^(n - A000120(n)), so the geometric mean of the first n terms tends to 2. The harmonic mean tends to 3/2.",
+      "status":"Proved; recorded formulas cited",
+      "scope":"Every positive product endpoint and both asymptotic mean limits",
+      "location":"Corollary 6"
+    },
+    {
+      "source":"Su (2026), Theorem 3.2",
+      "status":"Reproved; not a separate conjecture in the posing entries",
+      "scope":"All integer bases q>=2, powers r>=2, and positive indices",
+      "location":"Theorem 1"
+    },
+    {
+      "source":"Nonlinear polynomial weights",
+      "status":"Not posed; proved extension of Su's monomial case",
+      "scope":"P(0)=0, nonnegative integer coefficients, at least one positive term of degree >=2; all q>=2 and n>=1; numerators coprime to q including n=0",
+      "location":"Theorem 4; prime-power Corollary 5"
+    },
+    {
+      "source":"Linear weights P(t)=a*t",
+      "status":"Not posed; proved boundary case",
+      "scope":"Integers a>=0 and q>=2: the formal exponential equals 1/(1-x/q^a), with denominator q^(a*n)",
+      "location":"Section 4, after Corollary 5"
+    },
+    {
+      "source":"Other A006519 comments, formulas and linked sequences",
+      "status":"Not covered",
+      "scope":"The dyadic identity, the source-linked divisor-sum conjecture, product and two means are the selected related statements; unrelated combinatorial, bitwise and continued-fraction descriptions are outside this note"
+    }
+  ],
+  "proof_scope": {
+    "written_proofs":["Theorem 1, all monomial weights q,r>=2","Lemma 2, local Euler-product integrality","Corollary 3, denominator and positive odd numerators","Theorem 4, all specified polynomial weights and numerator coprimality","Corollary 5, prime-power specialization","Corollary 6, divisor-sum identity, dyadic product and both means","Section 4, linear boundary case"],
+    "lean_declaration":"D5.S1.Recurrence.Algebraic.HannaQuadraticExponentialDyadicDenominator.result",
+    "lean_source_revision":"074df09ddbbef1843ddb383577bfaa827f753e36",
+    "lean_source_url":"https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S1/Recurrence/Algebraic/HannaQuadraticExponentialDyadicDenominator.lean",
+    "lean_statement":"Existence of F=exp(logarithmInput) over rational formal series; coefficient and denominator 1 at index zero; denominator 2^(n^2+v_2(n)) for every n>=1. logarithmInput has coefficient 0 at index zero and 1/(m*2^(m^2)) at m>=1.",
+    "finite_checks":"checks.json gives five monomial cases, four nonlinear polynomial cases, three linear cases, both published OEIS tables, and dyadic identities through n=256. The infinite-index assertions and mean limits have written proofs."
+  }
+}
